@@ -1,0 +1,81 @@
+name: Publish production and sandbox
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_run:
+    workflows: [Website checks]
+    branches: [sandbox]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-${{ github.event_name == 'pull_request' && github.run_id || 'live' }}
+  cancel-in-progress: false
+jobs:
+  package:
+    name: Package static sites
+    runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'push'
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          path: production
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          ref: sandbox
+          path: preview-source
+          persist-credentials: false
+      - name: Copy static files without running sandbox code
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import os, re, shutil
+          allowed = {'.html','.css','.js','.mjs','.json','.png','.webp','.jpg','.jpeg','.gif','.svg','.ico','.woff','.woff2','.ttf','.otf','.pdf','.vcf','.mp4','.webm','.avif','.txt','.xml'}
+          for source, target, preview in [('production','public',False),('preview-source','public/sandbox',True)]:
+              root = Path(source)
+              out = Path(target)
+              out.mkdir(parents=True, exist_ok=True)
+              for directory, dirs, files in os.walk(root, followlinks=False):
+                  parent = Path(directory)
+                  dirs[:] = [d for d in dirs if not d.startswith('.') and not (parent/d).is_symlink() and (preview or d != 'sandbox')]
+                  for name in files:
+                      p = parent/name
+                      if name.startswith('.') or p.is_symlink() or not p.is_file() or p.suffix.lower() not in allowed: continue
+                      rel = p.relative_to(root)
+                      dest = out/rel
+                      dest.parent.mkdir(parents=True, exist_ok=True)
+                      if preview and p.suffix.lower() == '.html':
+                          html = p.read_text(encoding='utf-8')
+                          meta = '<meta name="robots" content="noindex,nofollow">'
+                          html = re.sub(r'<head(?:\s[^>]*)?>', lambda m: m.group(0)+meta, html, count=1, flags=re.I) if re.search(r'<head(?:\s[^>]*)?>',html,re.I) else meta+html
+                          dest.write_text(html, encoding='utf-8')
+                      else:
+                          shutil.copyfile(p,dest)
+              if not (out/'index.html').is_file():
+                  if not preview: raise SystemExit('Missing production index')
+                  (out/'index.html').write_text('<!doctype html><meta name="robots" content="noindex"><h1>A sandbox kezdőlapja jelenleg hiányzik.</h1>', encoding='utf-8')
+          assert Path('public/index.html').is_file()
+          assert Path('public/sandbox/index.html').is_file()
+          PY
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy both sites
+        id: deployment
+        uses: actions/deploy-pages@v4
