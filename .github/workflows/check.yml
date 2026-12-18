@@ -1,0 +1,50 @@
+name: Website checks
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [sandbox, main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: Validate website
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON and regenerate pages
+        run: |
+          python3 -m json.tool content.json > /dev/null
+          python3 -m json.tool reviews.json > /dev/null
+          python3 build.py
+          git diff --exit-code -- '*.html'
+      - name: Check local links and bilingual pages
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlsplit, unquote
+          errors = []
+          for name in ['index.html','en.html','etlap.html','en-menu.html','heti-menu.html','en-weekly-menu.html','kapcsolat.html','en-contact.html','rolunk.html','en-about.html','hazhozszallitas.html','en-delivery.html','impresszum.html','en-impressum.html','adatkezelesi-tajekoztato.html','en-privacy-policy.html','honlapterkep.html','en-sitemap.html']:
+              if not Path(name).is_file(): errors.append('Missing page: ' + name)
+          class Links(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  for key, value in attrs:
+                      if key not in ('href','src','poster') or not value: continue
+                      url = urlsplit(value)
+                      if url.scheme or url.netloc or not url.path: continue
+                      if not (page.parent / unquote(url.path)).exists(): errors.append(str(page) + ': ' + value)
+          for page in Path('.').glob('*.html'):
+              Links().feed(page.read_text())
+          if errors: raise SystemExit(chr(10).join(errors))
+          print('Site checks passed')
+          PY
+      - name: Prepare downloadable preview
+        run: |
+          mkdir -p preview
+          cp *.html *.css *.js *.webp *.svg *.png *.woff2 *.vcf *.json preview/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: website-preview
+          path: preview/
+          retention-days: 7
