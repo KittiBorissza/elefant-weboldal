@@ -1,17 +1,23 @@
 name: Website checks
 on:
+  push:
+    branches: [main]
   pull_request:
     branches: [main]
-  push:
-    branches: [sandbox, main]
+  workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: website-${{ github.ref }}
+  cancel-in-progress: false
 jobs:
   validate:
     name: Validate website
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Validate JSON and regenerate pages
         run: |
           python3 -m json.tool content.json > /dev/null
@@ -39,12 +45,40 @@ jobs:
           if errors: raise SystemExit(chr(10).join(errors))
           print('Site checks passed')
           PY
-      - name: Prepare downloadable preview
+      - name: Package website
         run: |
-          mkdir -p preview
-          cp *.html *.css *.js *.webp *.svg *.png *.woff2 *.vcf *.json preview/
-      - uses: actions/upload-artifact@v4
+          python3 - <<'PY'
+          from pathlib import Path
+          import os, shutil
+          allowed = {'.html','.css','.js','.mjs','.json','.png','.webp','.jpg','.jpeg','.gif','.svg','.ico','.woff','.woff2','.ttf','.otf','.pdf','.vcf','.mp4','.webm','.avif','.txt','.xml'}
+          root = Path('.')
+          out = Path('public')
+          out.mkdir(exist_ok=True)
+          for directory, dirs, files in os.walk(root, followlinks=False):
+              parent = Path(directory)
+              dirs[:] = [d for d in dirs if not d.startswith('.') and not (parent/d).is_symlink() and d != 'public']
+              for name in files:
+                  p = parent/name
+                  if name.startswith('.') or p.is_symlink() or not p.is_file() or p.suffix.lower() not in allowed: continue
+                  dest = out/p.relative_to(root)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copyfile(p,dest)
+          assert (out/'index.html').is_file()
+          PY
+      - uses: actions/upload-pages-artifact@v3
         with:
-          name: website-preview
-          path: preview/
-          retention-days: 7
+          path: public
+  deploy:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish validated website
+        id: deployment
+        uses: actions/deploy-pages@v4
