@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Elefánt Étterem és Kávézó
+N:Elefánt Étterem és Kávézó;;;;
+ORG:Elefánt Étterem és Kávézó
+TEL;TYPE=WORK,VOICE:+3688329695
+EMAIL;TYPE=WORK:elefantetterem@gmail.com
+ADR;TYPE=WORK:;;Óváros tér 6.;Veszprém;;8200;Hungary
+URL:https://www.elefantetterem.hu/
+END:VCARD

@@ -1,0 +1,306 @@
+{
+  "menu": [
+    {
+      "hu": "Levesek",
+      "items": [
+        {
+          "hu": "Tanyasi tyúkhúsleves - cérnametélt, zöldségek",
+          "price": 3200,
+          "en": "Farmhouse hen broth – fine noodles, vegetables"
+        },
+        {
+          "hu": "Téli arany krémleves-sült édesburgonya, vöröslencse, morzsolt kecskesajt, fokhagymás pirítós",
+          "price": 2800,
+          "en": "Winter golden cream soup – roasted sweet potato, red lentils, crumbled goat cheese, garlic toast"
+        }
+      ],
+      "en": "Soups"
+    },
+    {
+      "hu": "Előételek - Salátatálak",
+      "items": [
+        {
+          "hu": "Gambas Pil-Pil - fokhagymás-chilis olajban sült garnélarák, házi kovászos kenyér",
+          "price": 5400,
+          "en": "Gambas pil-pil – prawns in garlic and chilli oil, homemade sourdough bread"
+        },
+        {
+          "hu": "Cézár-saláta csirkemellel - klasszikus Cézár-öntet, római saláta, kruton, parmezán",
+          "price": 4400,
+          "en": "Chicken Caesar salad – classic Caesar dressing, romaine lettuce, croutons, Parmesan"
+        },
+        {
+          "hu": "Cézár-saláta garnélarákkal - klasszikus Cézár-öntet, római saláta, kruton, parmezán",
+          "price": 4900,
+          "en": "Prawn Caesar salad – classic Caesar dressing, romaine lettuce, croutons, Parmesan"
+        },
+        {
+          "hu": "Házi humusz tál - fűszeres csicseriborsó, sült kápiakrém, gránátalma, házi kovászos kenyér",
+          "price": 4200,
+          "en": "Homemade hummus platter – spiced chickpeas, roasted kapia pepper cream, pomegranate, homemade sourdough bread"
+        },
+        {
+          "hu": "Kamránk finomságai - válogatott sonkák és sajtok, házi kence, aszalt paradicsom, olívabogyó, kovászos kenyér",
+          "price": 5200,
+          "en": "Cured ham & cheese board – a selection of cured hams and cheeses, our house spread, sun-dried tomatoes, olives and sourdough bread"
+        }
+      ],
+      "en": "Starters & salads"
+    },
+    {
+      "hu": "Tészták",
+      "items": [
+        {
+          "hu": "Spagetti aglio e olio - garnélarák, fokhagyma, olivaolaj, paradicsom, rukkola, parmezán",
+          "price": 5400,
+          "en": "Spaghetti aglio e olio – prawns, garlic, olive oil, tomato, rocket, Parmesan"
+        },
+        {
+          "hu": "Toszkán csirkés spagetti - sajtkrémes paradicsom mártás, csirkemell, ropogós bacon, parmezán",
+          "price": 4800,
+          "en": "Tuscan chicken spaghetti – creamy tomato and cheese sauce, chicken breast, crispy bacon, Parmesan"
+        },
+        {
+          "hu": "Tejszínes gnocchi - karamellizált kelkáposzta, füstölt szalonna, pirított magvak",
+          "price": 4600,
+          "en": "Creamy gnocchi – caramelised savoy cabbage, smoked bacon, toasted seeds"
+        },
+        {
+          "hu": "Ricottás ravioli - sütőtökös parmezánkrém, omlós bélszíncsíkok",
+          "price": 5400,
+          "en": "Ricotta ravioli – pumpkin and Parmesan cream, tender beef tenderloin strips"
+        }
+      ],
+      "en": "Pasta"
+    },
+    {
+      "hu": "Gyerkőcöknek",
+      "items": [
+        {
+          "hu": "Húsleves cérnametélttel",
+          "price": 1800,
+          "en": "Chicken broth with fine noodles"
+        },
+        {
+          "hu": "Paradicsomos spagetti",
+          "price": 2200,
+          "en": "Spaghetti with tomato sauce"
+        },
+        {
+          "hu": "Sajtos gnocchi",
+          "price": 2600,
+          "en": "Gnocchi with cheese"
+        },
+        {
+          "hu": "Csirkemell pankóbundában - házi hasábburgonya",
+          "price": 2600,
+          "en": "Panko-crusted chicken breast – homemade fries"
+        }
+      ],
+      "en": "For children"
+    },
+    {
+      "hu": "Főételek",
+      "items": [
+        {
+          "hu": "Fűszeres karfiolsteak - selymes kápiakrém, aszalt áfonya, pirított mandula",
+          "price": 4800,
+          "en": "Spiced cauliflower steak – silky kapia pepper cream, dried cranberries, toasted almonds"
+        },
+        {
+          "hu": "Roston sült csirkemell - édesburgonyakrém, sült cékla, roppanós zöldségchips",
+          "price": 5400,
+          "en": "Grilled chicken breast – sweet potato cream, roasted beetroot, crunchy vegetable crisps"
+        },
+        {
+          "hu": "Tépett kacsa Burger -kacsamell, lilakáposzta-chutney, aszalt szilva, grillezett camembert, pirított briósbuci, házi hasábburgonya",
+          "price": 5800,
+          "en": "Pulled duck burger – duck breast, red cabbage chutney, dried prunes, grilled Camembert, toasted brioche bun, homemade fries"
+        },
+        {
+          "hu": "Lassan sült BBQ oldalas - ropogós parázsburgonya, kakukkfüves sült bébirépa, snidlinges tejföl",
+          "price": 6200,
+          "en": "Slow-cooked BBQ ribs – crispy baby potatoes, thyme-roasted baby carrots, chive sour cream"
+        },
+        {
+          "hu": "Sonkával és cheddarral töltött sertéskaraj - pankóbunda, sült fokhagymás burgonyapüré, zöld saláta",
+          "price": 5800,
+          "en": "Pork loin stuffed with ham and cheddar – panko crust, roasted garlic mashed potatoes, green salad"
+        },
+        {
+          "hu": "Borjúbécsi - házi hasábburgonya , zöldsaláta, fokhagymás snidlinges tejföl",
+          "price": 6800,
+          "en": "Veal schnitzel – homemade fries, green salad, garlic and chive sour cream"
+        },
+        {
+          "hu": "Vörösboros szarvaspörkölt - sült zellerkrém, pirított erdei gomba",
+          "price": 5800,
+          "en": "Venison stew with red wine – roasted celeriac cream, sautéed wild mushrooms"
+        },
+        {
+          "hu": "Bőrén sült lazacfilé - krémes sütőtökös rizottó, mascarpone, gránátalma, pirított magvak",
+          "price": 6400,
+          "en": "Crispy-skin salmon fillet – creamy pumpkin risotto, mascarpone, pomegranate, toasted seeds"
+        },
+        {
+          "hu": "Bőrén sült fogasfilé - citrusos vajhab, szezonális grillzöldség",
+          "price": 5600,
+          "en": "Pan-seared pike-perch fillet – citrus butter foam, seasonal grilled vegetables"
+        }
+      ],
+      "en": "Main dishes"
+    },
+    {
+      "hu": "Saláta - Savanyúság",
+      "items": [
+        {
+          "hu": "Kevert zöldsaláta - római saláta, uborka, paprika, pirított magvak",
+          "price": 1400,
+          "en": "Mixed green salad – romaine lettuce, cucumber, peppers, toasted seeds"
+        },
+        {
+          "hu": "Házi savanyúság",
+          "price": 1200,
+          "en": "Homemade pickles"
+        },
+        {
+          "hu": "Házi káposztasaláta",
+          "price": 1200,
+          "en": "Homemade cabbage salad"
+        }
+      ],
+      "en": "Salads & pickles"
+    },
+    {
+      "hu": "Édesek",
+      "items": [
+        {
+          "hu": "Házi mákos guba kalácsból készítve - vanília sodó, bogyós gyümölcsök",
+          "price": 2400,
+          "en": "Homemade poppy-seed bread pudding (mákos guba) – vanilla custard, berries"
+        },
+        {
+          "hu": "Ropogósra sütött túrógombóc - könnyű tejfölhab, házi málnalekvár",
+          "price": 2400,
+          "en": "Crispy cottage cheese dumplings – light sour cream foam, homemade raspberry jam"
+        },
+        {
+          "hu": "Vegán csokoládészuflé - erdei gyümölcsragu",
+          "price": 2400,
+          "en": "Vegan chocolate soufflé – forest berry compote"
+        },
+        {
+          "hu": "Pisztáciás baszk sajttorta - selymes gesztenyekrém, rum",
+          "price": 3200,
+          "en": "Pistachio Basque cheesecake – silky chestnut cream, rum",
+          "allergy_note": {
+            "hu": "Pisztácia- vagy földimogyoró-allergia esetén rendelés előtt kérdezd kollégáinkat.",
+            "en": "If you have a pistachio or peanut allergy, please speak to our team before ordering."
+          }
+        }
+      ],
+      "en": "Desserts"
+    }
+  ],
+  "weekly": [
+    {
+      "hu": "Hétfő",
+      "items": [
+        {
+          "hu": "Brokkoli krémleves sajtos krutonnal",
+          "price": 1150,
+          "en": "Broccoli cream soup with cheese croutons"
+        },
+        {
+          "hu": "Wokban pirított üvegtészta zöldségekkel, garnélarákkal, mogyoró szósszal",
+          "price": 2250,
+          "en": "Wok-fried glass noodles with vegetables, prawns and peanut sauce"
+        },
+        {
+          "hu": "Cheddar sajttal és sonkával töltött sertéskaraj fokhagymás burgonyapürével",
+          "price": 2450,
+          "en": "Pork loin stuffed with cheddar and ham, garlic mashed potatoes"
+        },
+        {
+          "hu": "Gesztenyepüré tejszínhabbal",
+          "price": 850,
+          "en": "Chestnut purée with whipped cream"
+        }
+      ],
+      "en": "Monday"
+    },
+    {
+      "hu": "Csütörtök",
+      "items": [
+        {
+          "hu": "Zöldfűszeres zellerkrémleves pirított baconnal",
+          "price": 1150,
+          "en": "Herbed celeriac cream soup with fried bacon"
+        },
+        {
+          "hu": "Lasagne",
+          "price": 2250,
+          "en": "Lasagne"
+        },
+        {
+          "hu": "Vajban párolt tőkehal zöldségágyon, hollandi mártással",
+          "price": 2450,
+          "en": "Butter-poached cod on vegetables with hollandaise sauce"
+        },
+        {
+          "hu": "Gesztenyepüré tejszínhabbal",
+          "price": 850,
+          "en": "Chestnut purée with whipped cream"
+        }
+      ],
+      "en": "Thursday"
+    },
+    {
+      "hu": "Péntek",
+      "items": [
+        {
+          "hu": "Húsleves májgombóccal",
+          "price": 1250,
+          "en": "Broth with liver dumplings"
+        },
+        {
+          "hu": "Ropogósra sütött csirkecomb rizi-bizivel",
+          "price": 2350,
+          "en": "Crispy roasted chicken leg with rice and peas"
+        },
+        {
+          "hu": "Máglyarakás",
+          "price": 1850,
+          "en": "Hungarian baked bread and apple pudding (máglyarakás)"
+        }
+      ],
+      "en": "Friday"
+    }
+  ],
+  "weekly_dates": {
+    "hu": "2026. december 14–18.",
+    "en": "14–18 December 2026"
+  },
+  "week_time": "11:30–14:00",
+  "weekly_theme": "olive",
+  "about": {
+    "hu": [
+      "Egy hely, ahová jó megérkezni",
+      "Veszprém történelmi belvárosában, az Óváros téren vagyunk. A régi épület boltíveit, különleges ablakait és vastag falait mi magunk is nagyon szeretjük. És persze az akváriumot, ami mellett ülve néha nehéz az étlapra figyelni.",
+      "Nekünk a vendéglátás a jó ételekről, a figyelmességről és az együtt töltött időről szól. Azt szeretnénk, hogy egy hétköznapi ebédre éppolyan szívesen gyere hozzánk, mint egy születésnapot megünnepelni.",
+      "A konyhán szeretjük a régi kedvenceket, de szívesen kísérletezünk új ízekkel is. Az étlapunk az évszakokkal változik, ebédre pedig minden héten más menüt főzünk.",
+      "Nyáron a teraszról figyelheted az Óváros tér nyüzsgését, télen pedig jólesik behúzódni a boltívek alá.",
+      "Egy gyors ebédre, egy hosszúra nyúló vacsorára vagy csak egy pohár borra is szívesen látunk.",
+      "Szeretettel várunk az Elefántban!"
+    ],
+    "en": [
+      "A place to feel at home",
+      "We’re on Óváros tér, the square in the heart of Veszprém’s old town. We love this old building with its arches, unusual windows and thick walls. And of course there’s the aquarium. Sit next to it and you might find it hard to keep your eyes on the menu.",
+      "For us, looking after our guests means good food, a little extra care and time to spend together. We want you to feel just as much at home here on a weekday lunch break as you do celebrating a birthday.",
+      "We love cooking old favourites and trying out new flavours. Our menu changes with the seasons, and we cook something different for lunch each week.",
+      "In summer you can watch the bustle of the square from our terrace. In winter it’s good to come in from the cold and settle in under the arches.",
+      "Come by for a quick lunch, linger over dinner or just drop in for a glass of wine.",
+      "We’d love to see you at Elefánt!"
+    ]
+  }
+}

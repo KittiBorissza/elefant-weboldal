@@ -1,0 +1,96 @@
+{
+  "checked": "2026-12-16",
+  "platforms": [
+    {
+      "name": "Google",
+      "stars": 4.7,
+      "count": 2202,
+      "read": "https://www.google.com/maps/place/@47.094161,17.905889,17z/data=!4m10!3m9!1s0x47699a67c15e3a79:0x2ebff52435fd30fa!5m2!4m1!1i2!8m2!3d47.094161!4d17.905889!9m1!1b1",
+      "write": "https://search.google.com/local/writereview?placeid=ChIJeTpewWeaaUcR-jD9NST1vy4",
+      "source": "https://wanderlog.com/place/details/3182996/elef%C3%A1nt-%C3%A9tterem"
+    },
+    {
+      "name": "Tripadvisor",
+      "stars": 4.4,
+      "count": 130,
+      "read": "https://www.tripadvisor.com/Restaurant_Review-g274919-d3166855-Reviews-Elefant_Etterem-Veszprem_Veszprem_County_Central_Transdanubia.html#REVIEWS",
+      "write": "https://www.tripadvisor.com/UserReviewEdit-g274919-d3166855-Elefant_Etterem-Veszprem_Veszprem_County_Central_Transdanubia.html",
+      "source": "https://www.tripadvisor.com/Restaurant_Review-g274919-d3166855-Reviews-Elefant_Etterem-Veszprem_Veszprem_County_Central_Transdanubia.html"
+    }
+  ],
+  "quotes": [
+    {
+      "platform": 0,
+      "author": "Viorel I",
+      "month": "2025-05",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VNclFucmlabGNMc1l3EAE!2m1!1s0x47699a67c15e3a79:0x2ebff52435fd30fa!3m1!1s2",
+      "hu": "Hangulatos, otthonos étterem, gyönyörű terasszal.",
+      "en": "Nice & cozy restaurant with a lovely terrace.",
+      "stars": 5,
+      "original": [
+        "en"
+      ]
+    },
+    {
+      "platform": 1,
+      "author": "NillSilva",
+      "month": "2022-06",
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g274919-d3166855-r844711086-Elefant_Etterem-Veszprem_Veszprem_County_Central_Transdanubia.html",
+      "hu": "Évek óta járunk ide, még sosem csalódtunk!",
+      "en": "Been coming here for years, never disappointed!",
+      "stars": 5,
+      "original": [
+        "en"
+      ]
+    },
+    {
+      "platform": 0,
+      "author": "Klara R",
+      "month": "2025-02",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChZDSUhNMG9nS0VJQ0FnTURBbWRPVUtREAE!2m1!1s0x47699a67c15e3a79:0x2ebff52435fd30fa!3m1!1s2",
+      "hu": "Nagyon kedves kiszolgálás és remek ételek.",
+      "en": "Supernice service and great food.",
+      "stars": 5,
+      "original": [
+        "en"
+      ]
+    },
+    {
+      "platform": 1,
+      "author": "Jacques",
+      "month": "2023-03",
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g274919-d3166855-r881215150-Elefant_Etterem-Veszprem_Veszprem_County_Central_Transdanubia.html",
+      "hu": "Holnap biztosan visszajövök.",
+      "en": "I am definitely coming back tomorrow.",
+      "stars": 5,
+      "original": [
+        "en"
+      ]
+    },
+    {
+      "platform": 0,
+      "author": "Alexandru D",
+      "month": "2024-01",
+      "url": "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sChdDSUhNMG9nS0VJQ0FnSUQxbHREZmp3RRAB!2m1!1s0x47699a67c15e3a79:0x2ebff52435fd30fa!3m1!1s2",
+      "hu": "A magyar konyha legjava!",
+      "en": "Hungarian food at its best!",
+      "stars": 5,
+      "original": [
+        "en"
+      ]
+    },
+    {
+      "platform": 1,
+      "author": "Zsolt Szegedi",
+      "month": "2019-03",
+      "url": "https://www.tripadvisor.com/ShowUserReviews-g274919-d3166855-r662301270-Elefant_Etterem-Veszprem_Veszprem_County_Central_Transdanubia.html",
+      "hu": "Megérte várni, az ételek gyorsan megérkeztek és nagyon finomak voltak.",
+      "en": "It was worth waiting, the food arrived fast and they were super delicious.",
+      "stars": 5,
+      "original": [
+        "hu",
+        "en"
+      ]
+    }
+  ]
+}
