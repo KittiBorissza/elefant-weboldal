@@ -1,34 +1,38 @@
 # Elefánt Étterem és Kávézó
 
-> **A hely, ahova jó megérkezni.**
+[Magyar főoldal](https://kittiborissza.github.io/elefant-weboldal/) · [English](https://kittiborissza.github.io/elefant-weboldal/en.html) · [Étlap](https://kittiborissza.github.io/elefant-weboldal/etlap.html) · [Heti menü](https://kittiborissza.github.io/elefant-weboldal/heti-menu.html)
 
-Bilingual restaurant website and publishing workflow, designed to make the menu, weekly offers and key visitor information easy to find and maintain.
+A veszprémi Elefánt vendégei telefonról is megnézhetik, mit főznek a héten, mikor van nyitva az étterem, és honnan rendelhetnek. A magyar és az angol oldalak közös forrásból készülnek. Így egy árváltozásnál egy helyen lehet ellenőrizni az adatokat.
 
-**[Weboldal / website ↗](https://kittiborissza.github.io/elefant-weboldal/)**
+![Az Elefánt bejárata adventkor](bejarat-advent.webp)
 
-<img src="bejarat-advent.webp" alt="Elefánt Étterem bejárata" width="100%">
+## Mit szeretnél átírni?
 
-## A projekt
-
-- Magyar és angol, mobilbarát felület a meglévő arculatra építve.
-- Étlap, heti menü, házhozszállítás, kapcsolat és vendégértékelések.
-- Saját éttermi fotókra épülő, interaktív galéria.
-- Egységes, strukturált tartalomfrissítés: a két nyelv egy forrásból generálható.
-
-## Szerkesztés
-
-| Tartalom | Forrás |
+| Tartalom | Szerkesztendő fájl |
 | --- | --- |
-| Étlap, heti menü, Rólunk | `content.json` |
-| Vendégértékelések | `reviews.json` |
-| Nyitvatartás, kapcsolat, oldalgenerálás | `build.py` |
-| Arculat, interakciók | `style.css`, `site.js` |
+| Étlap, heti ajánlat, bemutatkozás | [content.json](content.json) |
+| Vendégértékelések | [reviews.json](reviews.json) |
+| Nyitvatartás, elérhetőség és közös oldalelemek | [build.py](build.py) |
+| Színek, betűk, mobilos elrendezés | [style.css](style.css) |
+| Képek váltása és az interaktív étlap | [site.js](site.js) |
 
-```bash
+## Egy heti menü frissítése
+
+1. A jóváhagyott menü alapján írd át a fogásokat, a dátumot és az árakat a forrásban. Ellenőrizd a nyelvi változatokat is.
+2. A repó gyökeréből generáld újra az oldalakat. A kézzel módosított HTML-t a következő generálás felülírja.
+
+```sh
 python3 build.py
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-A generált HTML helyett a forrásfájlokat szerkeszd. Részletes technikai leírás: [WEBOLDAL.md](WEBOLDAL.md). Munkaszabályok és publikálás: [AGENTS.md](AGENTS.md).
+3. A [helyi heti menüben](http://127.0.0.1:8000/heti-menu.html) válts angolra, majd vissza. Ellenőrizd a pénznemet, a hosszú fogásneveket keskeny képernyőn és a Wolt-linket.
 
-Design és weboldal: **[Kitti Borissza](https://kitti.borissza.com)**. A fotók és a márkaelemek az eredeti jogosultak anyagai.
+[Technikai útmutató](WEBOLDAL.md) · [Szerkesztési szabályok és visszaállítás](AGENTS.md)
+
+Az átadott oldal a `main` ágról készül. Módosítás után ellenőrizd a **Website checks** eredményét és a publikált oldalt is.
+
+---
+
+Webdesign és megvalósítás · [Kitti Borissza](https://kitti.borissza.com/)  
+Decemberi fotók · Bitó Marietta. A fotók és a márkaelemek az eredeti jogosultak anyagai.
