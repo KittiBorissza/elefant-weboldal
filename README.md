@@ -36,3 +36,10 @@ Az átadott oldal a `main` ágról készül. Módosítás után ellenőrizd a **
 
 Webdesign és megvalósítás · [Kitti Borissza](https://kitti.borissza.com/)  
 Decemberi fotók · Bitó Marietta. A fotók és a márkaelemek az eredeti jogosultak anyagai.
+
+
+## Rövid esettanulmány
+
+- **Kiindulás:** Egy éttermi oldalnak egyszerre kell átadnia a hely hangulatát és gyors választ adnia arra, mit lehet enni, mikor van nyitva és honnan rendelhetünk.
+- **Megoldás:** Kétnyelvű oldal közös tartalomforrással, heti menüvel, interaktív étlappal, Wolt-linkkel, saját helyszínfotókkal és olíva–bordó színvilággal.
+- **Miért így?** A gyakran változó árak és ajánlatok könnyebben karbantarthatók, a vendég pedig könnyen megtalálja a konkrét információkat.
